@@ -1,0 +1,12 @@
+-- CreateTable
+CREATE TABLE "Teste" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "nome" TEXT NOT NULL
+);
+
+-- CreateTable
+CREATE TABLE "Teste3" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "telefone" INTEGER NOT NULL,
+    "nome" TEXT NOT NULL
+);
